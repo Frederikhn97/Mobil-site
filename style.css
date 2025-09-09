@@ -1,0 +1,87 @@
+/*************** Reset ******************/
+nav {
+  margin: 0;
+  padding: 0;
+}
+
+nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav li {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0x;
+  padding: 0px;
+}
+
+main {
+  margin: 3px;
+  padding: 3px;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+h1 {
+  font-family: "Sedgwick Ave", cursive;
+  font-weight: 400;
+  font-style: normal;
+  margin-bottom: 20px;
+}
+h2 {
+  font-family: "Sedgwick Ave", cursive;
+  font-weight: 400;
+  font-style: normal;
+  margin-bottom: 15px;
+  margin-left: 0px;
+}
+h3 {
+  margin-top: 20px;
+  margin-bottom: 15px;
+}
+p {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: font-style;
+  margin-bottom: 15px;
+}
+
+body {
+  background: linear-gradient(to bottom, #1bddff, lab(71.08% 35.49 55.08));
+}
+img {
+  display: block;
+  margin: 20px auto;
+  max-width: 100%;
+  height: auto;
+}
+footer {
+  margin-top: 20px;
+}
+dt {
+  margin-top: 15px;
+  font-weight: bold;
+}
+dl {
+  margin: 0;
+  padding: 0;
+}
+
+dt {
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+dd {
+  margin: 0;
+  padding: 0 0 10px 0;
+}
